@@ -4,15 +4,16 @@ Machine learning, deep learning, and data analytics applied to biomedical, biolo
 
 ## 🔬 Featured Research Projects
 
-| Project | Domain | Objective | Methods & Tools | Evidence |
+| Project | Domain | Objective | Methods & Tools | Link |
 |---|---|---|---|---|
+| **[Deep Learning for Tumor Detection in Lymph Node Histopathology Patches](https://github.com/harishmuh/histopathological_cancer_detection_PCam)** | Computational Histopathology & Biomedical Imaging | Compare baseline CNN, geometric augmentation, and EfficientNetB0 for tumor versus non-tumor classification in PCam histopathology patches; investigate prediction-associated image regions using Grad-CAM. | CNN · EfficientNetB0 · Transfer Learning · Grad-CAM · ROC-AUC · Bootstrap CI · TensorFlow/Keras | 📁 [Repository](https://github.com/harishmuh/histopathological_cancer_detection_PCam) |
 | **[Freshwater Fish Disease Classification Using Deep Learning and Explainable AI](https://github.com/harishmuh/fresh_water_fish_disease_classification_with_deep_learning_and_explainable_AI)** | Aquatic Disease Imaging | Classify seven freshwater fish disease categories using deep learning and investigate model predictions with explainable AI. | ResNet50 · DenseNet121 · EfficientNetB0 · Transfer Learning · Grad-CAM · TensorFlow/Keras | 📁 [Repository](https://github.com/harishmuh/fresh_water_fish_disease_classification_with_deep_learning_and_explainable_AI) · 🌐 [FishScan7](https://fishscan7.streamlit.app/) |
 | **[Explainability Analysis of Multi-label Thoracic Disease Predictions from Chest X-ray Images](https://github.com/harishmuh/Explaining-AI-decision-in-chest-X-rays-using-Grad-CAM)** | Biomedical Imaging & XAI | Investigate model predictions across 14 thoracic disease categories in chest X-ray images using a pretrained deep learning model. | DenseNet121 · Multi-label Classification · Grad-CAM · ROC/AUC · TensorFlow/Keras | 📁 [Repository](https://github.com/harishmuh/Explaining-AI-decision-in-chest-X-rays-using-Grad-CAM) · 🌐 [ThoraxScan14](https://thoraxscan14.streamlit.app/) |
 | **[Acute Leukemia Classification Using Gene Expression](https://github.com/harishmuh/Gene-Expression_Acute-Leukimia_MLClassification)** | Computational Disease Classification | Classify acute myeloid leukemia (AML) and acute lymphoblastic leukemia (ALL) using gene expression data from DNA microarray experiments. | PCA · Random Forest · XGBoost · LightGBM · SHAP · ROC/AUC · scikit-learn | 📁 [Repository](https://github.com/harishmuh/Gene-Expression_Acute-Leukimia_MLClassification) |
 
 ## 📚 Additional Projects
 
-| Project | Domain | Objective | Methods & Tools | Evidence |
+| Project | Domain | Objective | Methods & Tools | Link |
 |---|---|---|---|---|
 | **[PneumoScan-Junior](https://github.com/harishmuh/PneumoScan-Junior)** | Biomedical Imaging | Develop an educational and research application for pediatric pneumonia detection from chest X-ray images with model explainability. | Xception CNN · Transfer Learning · Grad-CAM · TensorFlow/Keras · Streamlit · Docker | 📁 [Repository](https://github.com/harishmuh/PneumoScan-Junior) · 🌐 [Web App](https://pneumoscan-junior.streamlit.app/) |
 | **[COVID-19 Positivity Prediction](https://github.com/harishmuh/COVID19_Prediction)** | Healthcare ML | Predict COVID-19 test positivity from demographic, symptom, and exposure-related variables. | Exploratory Data Analysis · Classification · Machine Learning | 📁 [Repository](https://github.com/harishmuh/COVID19_Prediction) |
